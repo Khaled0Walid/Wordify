@@ -1,0 +1,67 @@
+📌 Roadmap for Your Online Language School (step by step)
+Step 1 – Setup (done ✅)
+
+Installed Flask & dependencies.
+
+Created app.py, templates/, static/.
+
+Tested your first page.
+
+Step 2 – Basic Pages
+
+Create the main pages students/teachers will use:
+
+home.html → Landing page
+
+about.html → Info about the school
+
+contact.html → Contact form
+
+👉 Each will be in templates/, styled with static/style.css.
+
+Step 3 – Authentication (Students & Teachers)
+
+Register page → username, email, password, role (student or teacher).
+
+Login page → authenticate users.
+
+Logout.
+
+We’ll use Flask-Login + SQLAlchemy here.
+
+Step 4 – Dashboards
+
+Student Dashboard:
+
+See available teachers.
+
+Book 1-to-1 sessions.
+
+View upcoming lessons.
+
+Teacher Dashboard:
+
+Manage availability.
+
+Accept/reject bookings.
+
+See student list.
+
+Step 5 – Database
+
+Use SQLite at first (easy, built into Python).
+Tables:
+
+users → (id, username, email, password, role)
+
+teachers → (id, user_id, language, availability)
+
+lessons → (id, student_id, teacher_id, date, status)
+
+Step 6 – Features
+
+Booking system (calendar).
+
+Messaging system (chat/email-like).
+
+Payment integration (Stripe/PayPal) later.
