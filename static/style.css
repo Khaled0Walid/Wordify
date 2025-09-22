@@ -1,71 +1,100 @@
-/* Reset */
-* {
+/* Reset some default styles */
+body, h1, h2, p, ul {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
-/* Body */
+/* General */
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
-    background-color: #f9f9f9;
-    color: #333;
 }
 
-/* Header */
-header {
-    background: #028b9e;
-    color: white;
-    padding: 20px 0;
-    text-align: center;
-}
-
-header h1 {
-    margin-bottom: 10px;
-}
-
-/* Navigation */
-nav a {
-    color: white;
-    margin: 0 15px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-/* Main */
-main {
-    padding: 40px;
-    text-align: center;
-}
-
-main h2 {
-    font-size: 2rem;
-    margin-bottom: 15px;
-}
-
-main p {
-    font-size: 1.1rem;
-    margin-bottom: 20px;
-}
-
-/* Button */
-button {
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #333;
+    color: #fff;
     padding: 10px 20px;
-    font-size: 1rem;
-    background: #028b9e;
-    border: none;
-    border-radius: 5px;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+.nav-links li {
+    margin-left: 20px;
+}
+.nav-links a {
     color: white;
-    cursor: pointer;
+    text-decoration: none;
 }
 
-button:hover {
-    background: #028b9e;
+/* Hero */
+.hero {
+    background: #0073e6;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+.hero .btn {
+    background: white;
+    color: #0073e6;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+/* Features */
+.features {
+    padding: 40px 20px;
+    text-align: center;
+}
+.feature-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.feature {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* Courses */
+.courses {
+    padding: 40px 20px;
+    text-align: center;
+}
+.course-list {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.course {
+    background: #eee;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* Call to action */
+.cta {
+    background: #0073e6;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+.cta .btn {
+    background: white;
+    color: #0073e6;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
 }
 
 /* Footer */
@@ -73,6 +102,10 @@ footer {
     background: #333;
     color: white;
     text-align: center;
-    padding: 15px 0;
-    margin-top: 40px;
+    padding: 20px;
+}
+footer a {
+    color: #ddd;
+    margin: 0 5px;
+    text-decoration: none;
 }

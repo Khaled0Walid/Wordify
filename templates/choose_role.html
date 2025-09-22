@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Choose Your Role</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background: #f5f7fa;
+        }
+        h1 {
+            margin-bottom: 30px;
+        }
+        .role-container {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+        .role-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 200px;
+            transition: transform 0.2s;
+        }
+        .role-card:hover {
+            transform: scale(1.05);
+        }
+        a {
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            padding: 10px 15px;
+            background: #007BFF;
+            color: white;
+            border-radius: 6px;
+        }
+        a:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>How do you want to join Wordify?</h1>
+
+    <div class="role-container">
+        <div class="role-card">
+            <h2>👨‍🎓 Student</h2>
+            <p>Learn a new language with private 1-on-1 lessons.</p>
+           <a href="{{ url_for('signup_student') }}">Join as Student</a>
+        </div>
+
+        <div class="role-card">
+            <h2>👩‍🏫 Teacher</h2>
+            <p>Teach students worldwide and share your expertise.</p>
+            <a href="{{ url_for('signup_teacher') }}">Join as Teacher</a>
+
+        </div>
+    </div>
+</body>
+</html>
